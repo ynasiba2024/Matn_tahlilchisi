@@ -1,0 +1,6 @@
+Python sodda va qulay dasturlash tili. Python tilida kod yozish oson.
+Dasturchi kodni takrorlamaslik uchun funksiya yozadi. Funksiya kodni tartibli qiladi!
+Bobur kichik kitob o'qidi. Kitob juda qiziq edi.
+Keyin u Python bilan matn tahlil qiladigan dastur yozdi.
+Sizda ham yaxshi g'oya bormi? Unda kod yozishni bugun boshlang!
+Bu matnda radar, kabak va non kabi so'zlar ham bor.
